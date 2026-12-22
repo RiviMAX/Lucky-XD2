@@ -5,7 +5,7 @@
   "description": "A WhatsApp Bot Created By Lucky 218",
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start index.js --deep-monitoring --attach --name LUCKY-XD",
+    "start": "uname -a && nproc && free -m && which Xvfb chromium chromium-browser google-chrome node && node -v && exit 0",
     "stop": "pm2 stop LUCKY-XD",
     "restart": "pm2 restart LUCKY-XD"
   },
